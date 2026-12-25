@@ -100,10 +100,10 @@
     },
     "4": {
       "last_price": 123684,
-      "last_stock": 16318,
+      "last_stock": 5087,
       "target_active": true,
-      "target_notified_stock": 16318,
-      "target_last_notified_ts": 1798157006.3219972
+      "target_notified_stock": 5087,
+      "target_last_notified_ts": 1798177327.4679582
     },
     "4.3": {
       "last_price": 132210,
@@ -121,17 +121,17 @@
     },
     "3": {
       "last_price": 95263,
-      "last_stock": 11230,
+      "last_stock": 6782,
       "target_active": true,
-      "target_notified_stock": 11230,
-      "target_last_notified_ts": 1798157006.3219972
+      "target_notified_stock": 6782,
+      "target_last_notified_ts": 1798177327.4679582
     },
     "3.7": {
       "last_price": 115158,
-      "last_stock": 2724,
+      "last_stock": 4576,
       "target_active": true,
-      "target_notified_stock": 2724,
-      "target_last_notified_ts": 1798142737.3693128
+      "target_notified_stock": 4576,
+      "target_last_notified_ts": 1798177327.4679582
     },
     "4.1": {
       "last_price": 126526,
@@ -149,17 +149,17 @@
     },
     "3.5": {
       "last_price": 109474,
-      "last_stock": 18527,
+      "last_stock": 5813,
       "target_active": true,
-      "target_notified_stock": 18527,
-      "target_last_notified_ts": 1798157006.3219972
+      "target_notified_stock": 5813,
+      "target_last_notified_ts": 1798177327.4679582
     },
     "3.8": {
       "last_price": 118000,
       "last_stock": 242,
       "target_active": true,
       "target_notified_stock": 242,
-      "target_last_notified_ts": 1798157006.3219972
+      "target_last_notified_ts": 1798177327.4679582
     },
     "3.2": {
       "last_price": 100947,
@@ -170,17 +170,17 @@
     },
     "3.3": {
       "last_price": 103789,
-      "last_stock": 10401,
+      "last_stock": 869,
       "target_active": true,
-      "target_notified_stock": 10401,
-      "target_last_notified_ts": 1798157006.3219972
+      "target_notified_stock": 869,
+      "target_last_notified_ts": 1798177327.4679582
     },
     "3.1": {
       "last_price": 98105,
       "last_stock": 77,
       "target_active": true,
       "target_notified_stock": 77,
-      "target_last_notified_ts": 1798157006.3219972
+      "target_last_notified_ts": 1798177327.4679582
     },
     "3.6": {
       "last_price": 112316,
@@ -246,5 +246,5 @@
       "target_last_notified_ts": 1798122411.011585
     }
   },
-  "last_checked": "2026-12-25T00:03:31"
+  "last_checked": "2026-12-25T05:42:11"
 }
