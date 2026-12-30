@@ -9,35 +9,35 @@
     },
     "4.6": {
       "last_price": 136737,
-      "last_stock": 589,
+      "last_stock": 637,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
     },
     "4.8": {
       "last_price": 142421,
-      "last_stock": 4515,
+      "last_stock": 4072,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
     },
     "4.9": {
       "last_price": 145263,
-      "last_stock": 3610,
+      "last_stock": 3989,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
     },
     "5": {
       "last_price": 148105,
-      "last_stock": 7630,
+      "last_stock": 3910,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
     },
     "5.1": {
       "last_price": 150947,
-      "last_stock": 444,
+      "last_stock": 3833,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
@@ -51,7 +51,7 @@
     },
     "5.3": {
       "last_price": 156631,
-      "last_stock": 7198,
+      "last_stock": 3688,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
@@ -65,7 +65,7 @@
     },
     "5.5": {
       "last_price": 162316,
-      "last_stock": 6936,
+      "last_stock": 3554,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
@@ -79,17 +79,17 @@
     },
     "4.7": {
       "last_price": 139579,
-      "last_stock": 4432,
+      "last_stock": 326,
       "target_active": false,
       "target_notified_stock": null,
       "target_last_notified_ts": null
     },
     "4.4": {
       "last_price": 131052,
-      "last_stock": 8786,
+      "last_stock": 1945,
       "target_active": true,
-      "target_notified_stock": 8786,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_notified_stock": 1945,
+      "target_last_notified_ts": 1798617515.1412246
     },
     "3.9": {
       "last_price": 116842,
@@ -100,10 +100,10 @@
     },
     "4": {
       "last_price": 119684,
-      "last_stock": 8225,
+      "last_stock": 6714,
       "target_active": true,
-      "target_notified_stock": 8225,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_notified_stock": 6714,
+      "target_last_notified_ts": 1798617515.1412246
     },
     "4.3": {
       "last_price": 128210,
@@ -121,10 +121,10 @@
     },
     "3": {
       "last_price": 91263,
-      "last_stock": 3316,
+      "last_stock": 2436,
       "target_active": true,
-      "target_notified_stock": 3673,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_notified_stock": 2436,
+      "target_last_notified_ts": 1798617515.1412246
     },
     "3.7": {
       "last_price": 111158,
@@ -149,24 +149,24 @@
     },
     "3.5": {
       "last_price": 105474,
-      "last_stock": 16238,
+      "last_stock": 7673,
       "target_active": true,
-      "target_notified_stock": 16238,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_notified_stock": 7673,
+      "target_last_notified_ts": 1798617515.1412246
     },
     "3.8": {
       "last_price": 114000,
-      "last_stock": 7573,
+      "last_stock": 1537,
       "target_active": true,
-      "target_notified_stock": 7573,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_notified_stock": 1537,
+      "target_last_notified_ts": 1798617515.1412246
     },
     "3.2": {
       "last_price": 96947,
-      "last_stock": 1577,
+      "last_stock": 2315,
       "target_active": true,
       "target_notified_stock": 2405,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_last_notified_ts": 1798617515.1412246
     },
     "3.3": {
       "last_price": 99789,
@@ -180,14 +180,14 @@
       "last_stock": 109,
       "target_active": true,
       "target_notified_stock": 20,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_last_notified_ts": 1798617515.1412246
     },
     "3.6": {
       "last_price": 108316,
-      "last_stock": 691,
+      "last_stock": 659,
       "target_active": true,
       "target_notified_stock": 442,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_last_notified_ts": 1798617515.1412246
     },
     "2.1": {
       "last_price": 68170,
@@ -205,10 +205,10 @@
     },
     "3.4": {
       "last_price": 102631,
-      "last_stock": 5116,
+      "last_stock": 1090,
       "target_active": true,
-      "target_notified_stock": 5116,
-      "target_last_notified_ts": 1798593471.0613077
+      "target_notified_stock": 1090,
+      "target_last_notified_ts": 1798617515.1412246
     },
     "2.5": {
       "last_price": 79155,
@@ -246,5 +246,5 @@
       "target_last_notified_ts": 1798122411.011585
     }
   },
-  "last_checked": "2026-12-30T01:17:54"
+  "last_checked": "2026-12-30T07:58:38"
 }
